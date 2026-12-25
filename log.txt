@@ -14710,3 +14710,25 @@ Exception: Unable to retrieve a valid PDF
 2026-12-22 17:39:43,234 - __main__ - INFO - Saved rates for 30 currencies, published 2026-12-22 15:54
 2026-12-23 17:31:28,204 - __main__ - INFO - Saved rates for 30 currencies, published 2026-12-23 09:13
 2026-12-24 17:25:07,763 - __main__ - INFO - Saved rates for 30 currencies, published 2026-12-23 09:13
+2026-12-25 17:21:05,512 - __main__ - WARNING - Failed to download PDF from https://sbi.bank.in/documents/16012/1400784/FOREX_CARD_RATES.pdf: PdfDownloadError('Response is not a PDF: status=200 url=https://sbi.bank.in/documents/16012/1400784/FOREX_CARD_RATES.pdf content-type=text/html; charset=utf-8 length=247 body="<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 18326939138501135495<br><br><a href=\'javascri"')
+2026-12-25 17:21:06,490 - __main__ - WARNING - Failed to download PDF from https://bank.sbi/documents/16012/1400784/FOREX_CARD_RATES.pdf: PdfDownloadError('Response is not a PDF: status=200 url=https://bank.sbi/documents/16012/1400784/FOREX_CARD_RATES.pdf content-type=text/html; charset=utf-8 length=247 body="<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 16627993090831560531<br><br><a href=\'javascri"')
+2026-12-25 17:21:06,490 - __main__ - INFO - Failed to download PDF directly. Attempting with proxies...
+2026-12-25 17:21:06,828 - __main__ - INFO - Could not find a free proxy: There are no working proxies at this time.
+2026-12-25 17:21:06,828 - __main__ - INFO - Download round 1/3 failed. Retrying in 120s...
+2026-12-25 17:23:07,709 - __main__ - WARNING - Failed to download PDF from https://sbi.bank.in/documents/16012/1400784/FOREX_CARD_RATES.pdf: PdfDownloadError('Response is not a PDF: status=200 url=https://sbi.bank.in/documents/16012/1400784/FOREX_CARD_RATES.pdf content-type=text/html; charset=utf-8 length=247 body="<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 18326939139385482781<br><br><a href=\'javascri"')
+2026-12-25 17:23:08,609 - __main__ - WARNING - Failed to download PDF from https://bank.sbi/documents/16012/1400784/FOREX_CARD_RATES.pdf: PdfDownloadError('Response is not a PDF: status=200 url=https://bank.sbi/documents/16012/1400784/FOREX_CARD_RATES.pdf content-type=text/html; charset=utf-8 length=247 body="<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 14223781715025162976<br><br><a href=\'javascri"')
+2026-12-25 17:23:08,609 - __main__ - INFO - Failed to download PDF directly. Attempting with proxies...
+2026-12-25 17:23:08,875 - __main__ - INFO - Could not find a free proxy: There are no working proxies at this time.
+2026-12-25 17:23:08,875 - __main__ - INFO - Download round 2/3 failed. Retrying in 120s...
+2026-12-25 17:25:09,642 - __main__ - WARNING - Failed to download PDF from https://sbi.bank.in/documents/16012/1400784/FOREX_CARD_RATES.pdf: PdfDownloadError('Response is not a PDF: status=200 url=https://sbi.bank.in/documents/16012/1400784/FOREX_CARD_RATES.pdf content-type=text/html; charset=utf-8 length=247 body="<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 16627993080829357592<br><br><a href=\'javascri"')
+2026-12-25 17:25:10,496 - __main__ - WARNING - Failed to download PDF from https://bank.sbi/documents/16012/1400784/FOREX_CARD_RATES.pdf: PdfDownloadError('Response is not a PDF: status=200 url=https://bank.sbi/documents/16012/1400784/FOREX_CARD_RATES.pdf content-type=text/html; charset=utf-8 length=246 body="<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 6856901917269100186<br><br><a href=\'javascrip"')
+2026-12-25 17:25:10,496 - __main__ - INFO - Failed to download PDF directly. Attempting with proxies...
+2026-12-25 17:25:10,783 - __main__ - INFO - Could not find a free proxy: There are no working proxies at this time.
+2026-12-25 17:25:10,783 - __main__ - ERROR - An error occurred: Unable to retrieve a valid PDF after 3 rounds
+Traceback (most recent call last):
+  File "/home/runner/work/sbi_forex_rates/sbi_forex_rates/main.py", line 652, in main
+    file_content = get_latest_pdf_from_sbi()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/sbi_forex_rates/sbi_forex_rates/main.py", line 496, in get_latest_pdf_from_sbi
+    raise PdfDownloadError(f"Unable to retrieve a valid PDF after {rounds} rounds")
+PdfDownloadError: Unable to retrieve a valid PDF after 3 rounds
